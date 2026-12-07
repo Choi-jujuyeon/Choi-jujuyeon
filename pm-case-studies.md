@@ -17,7 +17,7 @@
 **리뷰만으로는 "나에게 맞는지" 알 수 없는 소비자와, 현지 소비자를 모르는 브랜드를 같은 AI Twin으로 도왔다.**
 
 - **기간 · 팀** · 2026.11.27 ~ 11.29, 4명 (PM · 화면은 나, 명세 · 백엔드 · AI는 팀원 3명)
-- **저장소** · 코드 저장소는 비공개다(상품 · 후기 데이터의 재배포 조건을 확인하지 못했다). README와 화면은 [ditto-showcase](https://github.com/Choi-jujuyeon/ditto-showcase)에 있다.
+- **저장소** · [Choi-jujuyeon/ditto](https://github.com/Choi-jujuyeon/ditto)
 - **영상** · [서비스 소개(2분 45초)](https://youtu.be/bW6Mq6foTAg)
 
 ### 문제와 근거
@@ -54,7 +54,7 @@
 - 시연 데이터는 화면에도 표시해야 한다. 정직하게 답할 준비만으로는 부족하다.
 - 같은 화면의 기준(디자인인가, 기능인가)은 작업을 나눌 때 먼저 정해야 병합에서 싸우지 않는다.
 
-→ 자세한 내용: [Ditto 쇼케이스](https://github.com/Choi-jujuyeon/ditto-showcase)
+→ 자세한 내용: [Ditto README](https://github.com/Choi-jujuyeon/ditto)
 
 ---
 

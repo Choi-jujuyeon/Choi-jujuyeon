@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="149" height="30" viewBox="0 0 149 30" role="img" aria-label="PM · Backend">
+<!-- Text uses subsets of Pretendard (c) 2021 Kil Hyung-jin, https://github.com/orioncactus/pretendard, and JetBrains Mono (c) 2020 The JetBrains Mono Project Authors, https://github.com/JetBrains/JetBrainsMono. Both are licensed under the SIL Open Font License 1.1 (https://openfontlicense.org); the subsets are renamed. -->
+<title>PM · Backend</title>
+<style>
+@font-face{font-family:'JY Sans';font-weight:600;src:url(data:font/woff2;base64,d09GMgABAAAAAAUsAA0AAAAACYAAAATaAAFPGgAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbgVQcKgZgAGwKhzCGOgE2AiQDLAsYAAQgBYQwByAbDwhRlFBOGMGXB7wMyb64GU5QHYWq60QnLCJ+GcIiprPOIITXJz78vIqgfuy3974oIppIDNGtaTItmZDxSgtQComQqHwr1nSDICNPhkvgAFA+0T2B7PgaT0aUYnMnPBhCsbS8HdWVtVAPAut3ApyJgJSwBc7/cIC65p/+3mlja/TPW6KBBdwF/u61xnj4sY2FiSW2pwYyliW+gTqPBLNtWSsGxR6FO9JKRGLPnUSgCkhCUhYCZaPWlZdXr5/RfziNGH1Z+Ddy7i8DRhOIySppI955QlGyr4oTiYacRtLaR++qVVt3S6TPmAJKzKKcvAwmlmDHTsKflTlNdNyYPjKKk7P5z6SjRm4yuwReqUD68pcSIgoZuS6LSAOX7uUJ/0B4C/9BdcR7KZadzdV4B3U18GTQ6g/Sz1cdgmZDFcmgQzfuCRQW/jKiSI/Alg4VyhUpqKRhVWzXDtogeiC+AWRBnu8zJmKN7LXUTbYhtJngHcYPb9u8l0fs8vcHP98ijNXOf1P89esQsqEB1+moDUR+QAulKITTiQcKzDP9fTF/whdxkA/yQ2zkP6/eYHlx+3h+CjHv0O7gWypu4zC6UTUYO8xENFRCcRRFg2AAhi6algZmwiNdKNejiahZ7waEPC5tbCPTUUYTY2G+WlBZ6lAxU7orCkBe30K+RjCW8jfS8CfYmDVhYYtbadBxAudhgE0iDSZihUqnAC/awRHgtSMAcAyAPo1SU6pl4GsArmXN2dw1Y9tap8D4fNe9pBIjSVu7yNbdqfWeRalc3a0IWz1RERtvfuXjdQfPWzpeFTIU1va1ccNT2LDfsmbv0/1b+0YiwKr5/ZTcc+xhXwg/xV+O0OCmDpc98/W8mZjgdfOFT/nu18wfw0mJSb5+ifFJX0mQvvU4owU1YDYMLVVLHSN1W8k337kGrmnT6pFuM1IhVTHU1yzuKfliYx/bCnnDdJtvYpKMhrw7v5CVIOi8Jw051opS0LHjdWLgv4rK4P/UVRi+sLKjZq77102qrpZ6yl4aokUOziIlXpoqWp7Gm7S/8ty8WufNIiFh21yE+7/mFs8/86EhNw2H0f7/Z/w1NJDGwzezVt21BYrtbPkL3DXV1N21+QqtbPiL3XXVoHfH+5igP7XVwf9fJubGPfSM+N6t8h30JCP8JdVVXQVDf+80DE6YUAh4lw+ygu7OorLyHhLiHkxJ4FTWwMGtke1nK9aHbC8rrhqaOwH4gdDXHvKEYYW1t2uNsV43BHf8T3By9hVRPtb291gJgEDsdT/Hry8ZbxL4K2aK4MfR6Avglz/K+Zsu2BQcQEECQeHjHxRZVy3cKGmWqRR5iueQq3rM//aY/VgGWDnPwXWU2+LQ4+kpalAooWJCHYSkXx0XACg4VhHZEqYBcUK9aWKibnKy2r1z8loxpy4Gff529aamzBGXJxcwaHQR8o2sW7VuA7lisJFzuRjTLJgM7NIH8kTAQo8UmphNEEjwZNuq1aHipi7QM50hxZ9ysWgdAKKqTTX9ChLibQaJooMUMnLWXqYIkIhOCdkXrpE73kqZQeW1EnGufVVBIYObvGuWvZEcltsbuQoTJElrHO4V2QJvyvADRdDee+ABocg++uZvf8Szb8WKkCRg8ERCSyGDbckV0Ky4c+p61VrRiKvt9wcAAA==) format('woff2')}
+
+.up{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.fade{animation:fade 1s ease both}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .6s cubic-bezier(.3,1.6,.5,1) both}
+@keyframes pop{from{opacity:0;transform:scale(0)}to{opacity:1;transform:scale(1)}}
+
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<g class="pop" style="animation-delay:0.10s"><rect x="1.0" y="1" width="52.1" height="28" rx="14" fill="#161627" stroke="#FFB547" stroke-opacity=".7" stroke-width="1.4"/><circle cx="14.0" cy="15" r="3.5" fill="#FFB547"/><text x="23.0" y="20.0" font-family="JY Sans" font-weight="600" font-size="13.5" fill="#FFB547" text-anchor="start">PM</text></g><g class="pop" style="animation-delay:0.22s"><rect x="61.1" y="1" width="86.4" height="28" rx="14" fill="#161627" stroke="#8C9EFF" stroke-opacity=".7" stroke-width="1.4"/><circle cx="74.1" cy="15" r="3.5" fill="#8C9EFF"/><text x="83.1" y="20.0" font-family="JY Sans" font-weight="600" font-size="13.5" fill="#8C9EFF" text-anchor="start">Backend</text></g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="167" height="30" viewBox="0 0 167 30" role="img" aria-label="UI/UX · Frontend">
+<!-- Text uses subsets of Pretendard (c) 2021 Kil Hyung-jin, https://github.com/orioncactus/pretendard, and JetBrains Mono (c) 2020 The JetBrains Mono Project Authors, https://github.com/JetBrains/JetBrainsMono. Both are licensed under the SIL Open Font License 1.1 (https://openfontlicense.org); the subsets are renamed. -->
+<title>UI/UX · Frontend</title>
+<style>
+@font-face{font-family:'JY Sans';font-weight:600;src:url(data:font/woff2;base64,d09GMgABAAAAAAUMAA0AAAAACbwAAAS6AAFPGgAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbgj4cKgZgAHwKhmSFTwE2AiQDNAscAAQgBYQwByAbJghIHoPjbolFiSDaEspdxJ8P6urxAOX5/2emk6ZN0vvkb3kH5RPai6sLrr68gpujvPenkPdYSoE2r8nW+MaJxBFAAfxf3etrNqVUrqIBC3BEatM3c+9RcFMalYbhKhDBTKxb6SCxiIaiAQlYXD8wfttqBFLRqwSxYTNPhmUfPu8hAipAFESlIKCwgmDaO+yUWwrmZxxLMJhL8M9oOv1EBYMht0nSxagwk8Uw3bNWC9Uxmss1UCUFqZo57qOdEN0s4V6v6sppdkLzkU6gOZ+xNE9tzn6taL5l5rUBSEt3ML8laEsyuY5gW5uQBMmYKGvQfSWeAscMXZzaz8RD6JGtl67hAe8UP/NivBHlLRoDEfmBbH9AWQmcgGWQ/KG+NcgfCr8iQNoq24BlmCKihdl0BMym6xRgLks62pYRIF2WMpUoMgVpEmlb4XfZfPHpIw/dfutVl196iUDFPYmFs5vA74QrqTjJtxF2iHQQB4kk2xRp7oDNdGcjh+mWNg66vTX0nG+uMofainmctkGqelXdq9uXjnxeXP/lWMh7T4fR0fKG8fE71OXpvVNONT2tOKU6/TSzL8bGwmXj4+UNB5pk5flFKEaK8WTdZWNjxfUjI4qRy4tZBkZZ1Pomd5Qujh77WnuAWdUtlWfuAN0iu4zQUx5w6Qg9Vf9IbwjrXkpTVRfp0sGT2hnObN70GQfrFaFslbE8sKjL7jVnSAA/SgDyIyB1u+fdCnf2jHbWOfHZR6cevPGIR7WsruuT7Nlk3282vH7/7b8UV7z8it3itl/ufz09eHjhrDv3aW5esHfB7MNXWvWrhdW2s1Y5evuD4bVSLKrt9mt8cvu94TVg5qxLY2f+277j7D+Xhy+dOPJ4sbgP2bP/bDE/+q2JuwfPrIh9hOdiHlTLikvwL4l+iGZjHlGriuHgnPdTF//ZuP6S/y9n3Xf952eP/bG/8DsctuNYnVZS1BZ32W/7Iwdnvr9H37sVdt3yTDkpK4ekphDdHfWI/+2A+YpHrjm5s23D0dX7XfJmfyaWu1tTmehNcT7sn/NmxiV/12+45N+bGQ8+9NMNF//bsP6Sf6+nP3TgZVIX/RhNRT9O6krLOzBKm9f/P5SDwZNb/dxjuujweSfXR274Vm/H7tI7yTFbC6lDrHpFz73QzLMRgV9uONW3LN2mfNxxR618/8HUT/f8PvliSfq5Z0BA2HvhA7p7HtZgscXvhjod8IVUPxu+i9l3x9x+bM7mZwC5CAL5w31r0GEu+5ylRbfpdbg3fEu60EScaSJ7Up5vN/7pnr3S9fZIL7ogPWuPVnJB/NIq8Zm5tNCzPH0QREvRxwkAkDuMjpC62AKgNRiwBUTebtZkrkpr22zY2gvLGNlnwAZhle3JNLopOAwWgWw0VbDA7xUCycERIZm6tcMYfngcLFsVpEQTTFWMwmgnaqLE1Ui4QIFB+OD5YSkWl6tOJ8NI1QtAJzp5DAWlqkWcFhQDKa3QUl7vRVCQYFFSnyUXUkCT76X351LAN1FOICouh0gQf5uOlGJnhxfCJh2aGsImzcSQdOJWIUjTbJKkCJGIhjqeTWhECxBA1dI9pUHExJ/62kX+ZApGgALpcmuEDvXUuNoCAAA=) format('woff2')}
+
+.up{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.fade{animation:fade 1s ease both}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .6s cubic-bezier(.3,1.6,.5,1) both}
+@keyframes pop{from{opacity:0;transform:scale(0)}to{opacity:1;transform:scale(1)}}
+
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<g class="pop" style="animation-delay:0.10s"><rect x="1.0" y="1" width="68.3" height="28" rx="14" fill="#161627" stroke="#FF6FAE" stroke-opacity=".7" stroke-width="1.4"/><circle cx="14.0" cy="15" r="3.5" fill="#FF6FAE"/><text x="23.0" y="20.0" font-family="JY Sans" font-weight="600" font-size="13.5" fill="#FF6FAE" text-anchor="start">UI/UX</text></g><g class="pop" style="animation-delay:0.22s"><rect x="77.3" y="1" width="89.0" height="28" rx="14" fill="#161627" stroke="#5AC8FA" stroke-opacity=".7" stroke-width="1.4"/><circle cx="90.3" cy="15" r="3.5" fill="#5AC8FA"/><text x="99.3" y="20.0" font-family="JY Sans" font-weight="600" font-size="13.5" fill="#5AC8FA" text-anchor="start">Frontend</text></g>
+</svg>

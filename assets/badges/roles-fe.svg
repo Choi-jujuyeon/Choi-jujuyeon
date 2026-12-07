@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="91" height="30" viewBox="0 0 91 30" role="img" aria-label="Frontend">
+<!-- Text uses subsets of Pretendard (c) 2021 Kil Hyung-jin, https://github.com/orioncactus/pretendard, and JetBrains Mono (c) 2020 The JetBrains Mono Project Authors, https://github.com/JetBrains/JetBrainsMono. Both are licensed under the SIL Open Font License 1.1 (https://openfontlicense.org); the subsets are renamed. -->
+<title>Frontend</title>
+<style>
+@font-face{font-family:'JY Sans';font-weight:600;src:url(data:font/woff2;base64,d09GMgABAAAAAARUAA0AAAAACEQAAAQEAAFPGgAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbgUwcKgZgAFwKhRiETwE2AiQDJAsUAAQgBYQwByAbBAdIHoPjbmllMpTJuhvP86auxMP/j9Xu+/NHZXcbJpVDNPEEoVijuiQ9XUNVySTLZMYAPO0GOaNRDakyyE+yfZjN/3CAicvxjwn0fz5FH+yBX2Q05qYxBsYJJpJ2nhUXRRM88AAniGfbEi2i3wKJYzMnEhJ77iQCDUASkooQqJnCjfiSqIQMKB8vpUgoy/BnjByj8UjIctGyqi3oyUqoSLaRxAE8MooMt4bhJ70wvJ8/dH8HY0kB/IKSkHMKiticlGWha+JI50inscF0dwEgl1aL50CK4izJS+DOLEhvbEgjzcoFkNxMwPlbvCUzHUdAoMoLRepQvif2AQTkeVJrABMoIqGAAQmBAUkrQEtFUjJBFBo2HmooJohSgbx7hB2w2GwzzUjMIKv274EOeAXEHABkUEJIn5gLkWmTvIaqvpyOqqqGTnMzmk6IWJF3Sg3KSeUwWfHxd4FYp1CoMJypIKXQKC8mf6Mm/CEU6xQI5Idu3EDHt5sKawqmgda3okBa6K5wg+LyxYLV1gwlRTkF1HspQ1JeqjNgzr2k42u4o/ll3BOrHmolG83ykh1XezgaJ6pi3jJbSl5MQUJBXEGuv7oG+FsDKO8Bx+XiuNjErh5N5eiaJXcWjBTcKWBK4mz/XA///+YttX/Pd3bcKjwsbyhSfPJng3Lx4VuzrvKzAxZXsvwX8DPT0vG+/BbSmf6L+blp2DvyYaDt79rV7aJXo3OHHtX2/Nid8gO7lvY0R6ancgM7/2jvbR85kdDyfj5i5/LZobHxVEQ4JRmJJkH/XipbFq5g1HPXFOftRvtT0QjJbqyIYPj5kknYPfJ2uP3f6jXt/2f3goVEtf1fs3r9m6GFmeepQr+ldJrfMopmZNWRmS4K/1lZkHkQ9OupokH+JKPIx/OdVKScSRTbP7gqogOYeaZJ4BFz0tvl60e9ovI5IVm9KNu34MQCSVEWAARivb5hx5F5xSoB3ysSsoCfNUVjAL/8d92Ezf85ZaZMNaAsgaB8X6QOFWYwLjMhBgCoVuBmvIB8Gn1ZICkPISFvQFNeg4SCJE6mJ2yIoWoyaRCScaRxBABlu0iILAfmADOhZQ6QkFVMNiqHKRkgmWYQ6PrtWmbHMoRj42jEw8LARCGsRXDjwo07QjyWaoQYjWqRGBxVYiHFyUVIV4rEl4aGoVa1Ujy9meDFhYtibIhjMQMTy9YchY1EeRUA6Lb6uDgNYRpSjaUcLaJIU4FIpcxpGh4uUphoPBwrASEZxz4XvpgQAjjYsgKKfCzsEnPlJKsJGZi7jYmaS9UpxTo6VqZajdVjZYkRSnfHQqXi657ih8BEoXD4ceaMrxwPCweFzwkfSzUnbDwMzpJFSfD5JAy5oaENAA==) format('woff2')}
+
+.up{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.fade{animation:fade 1s ease both}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .6s cubic-bezier(.3,1.6,.5,1) both}
+@keyframes pop{from{opacity:0;transform:scale(0)}to{opacity:1;transform:scale(1)}}
+
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<g class="pop" style="animation-delay:0.10s"><rect x="1.0" y="1" width="89.0" height="28" rx="14" fill="#161627" stroke="#5AC8FA" stroke-opacity=".7" stroke-width="1.4"/><circle cx="14.0" cy="15" r="3.5" fill="#5AC8FA"/><text x="23.0" y="20.0" font-family="JY Sans" font-weight="600" font-size="13.5" fill="#5AC8FA" text-anchor="start">Frontend</text></g>
+</svg>
