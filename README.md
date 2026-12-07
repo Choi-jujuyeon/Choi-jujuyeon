@@ -4,7 +4,7 @@
 
 <p align="center">
   2023년 멋쟁이사자처럼 블록체인 스쿨에서 처음 웹을 만들었습니다. 이후 해커톤과 스터디를 거쳐 2026년 SSAFY 15기까지 왔습니다.<br>
-  팀 프로젝트 9개 중 8개에서 화면을 만들었고 4개에서는 PM을 맡았습니다. 그사이 상도 세 번 받았습니다.
+  팀 프로젝트 9개 중 8개에서 화면을 만들었고 4개에서는 PM을 맡았습니다. 그사이 상도 네 번 받았습니다.
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@
 
 ## 걸어온 길
 
-<img src="assets/journey.svg" width="100%" alt="걸어온 길. SSAFY 이전: 2023 멋쟁이사자처럼 블록체인 스쿨 3기, 2023.06–07 CELEBDAY, 2023.09 Ethcation(ETHCON Korea 2023 해커톤), 2024.05–06 ChainStay(Chainlink 해커톤), 2025.04–05 느낌한조각. 2026: 막써장, PinGo(우수상), 앞서가게(우수상), mairor, Ditto(최우수상).">
+<img src="assets/journey.svg" width="100%" alt="걸어온 길. SSAFY 이전: 2023 멋쟁이사자처럼 블록체인 스쿨 3기, 2023.06–07 CELEBDAY, 2023.09 Ethcation(ETHCON Korea 2023 해커톤, Polygon Public Goods 스폰서상), 2024.05–06 ChainStay(Chainlink 해커톤), 2025.04–05 느낌한조각. 2026: 막써장, PinGo(우수상), 앞서가게(우수상), mairor, Ditto(최우수상).">
 
 ## 대표 프로젝트
 
@@ -130,6 +130,7 @@ GPS가 닿지 않는 지하철역 안에서 카메라 한 장면으로 위치를
 
 ### [Ethcation](https://github.com/Choi-jujuyeon/BPSEthcation)
 
+<img src="assets/badges/award-ethcation.svg" height="26" alt="스폰서상 · Polygon Public Goods · ETHCON Korea 2023"><br>
 <img src="assets/badges/roles-fe.svg" height="26" alt="Frontend">
 
 블록체인 개념을 퀴즈로 배우고 배지와 NFT 수료증으로 학습 동기를 주는 모바일 학습 앱. 팀원 1명과 React 화면을 만들었습니다.
